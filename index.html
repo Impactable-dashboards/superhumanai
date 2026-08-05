@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Superhuman AI · Intelligence Room · Impactable</title>
+<meta name="description" content="Competitor white space, audience targeting, channel ecosystem, and a full-funnel motion for Superhuman AI's advertiser acquisition. Prepared by Impactable.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --asphalt:#0A0A0C;--concrete:#15151A;--court:#22222A;--bone:#F4F1EA;--chalk:#D8D4C8;
+  --navy:#0D2D5E;--navy-deep:#071A38;--blue:#1B9BD1;--blue-soft:#5BB8E0;
+  --canopy:#D4FF3D;--moss:#7BAA3E;--terracotta:#C4521F;--hazard:#FF5A1F;--clay:#FFB627;--jet-pink:#FF2D7A;
+  --bg:var(--asphalt);--surface:var(--concrete);--line:var(--court);--ink:var(--bone);--muted:#9a9788;--card:#15151A;
+  --accent-text:var(--canopy);
+  --terra-text:#E27A4A;   /* brighter terracotta for AA on dark surfaces */
+}
+html[data-theme="light"]{
+  --bg:#F4F1EA;--surface:#FBFAF6;--line:#E0DCCF;--ink:#161512;--muted:#565247;--card:#FFFFFF;--chalk:#33302A;
+  /* darkened accent text variants that pass AA (>=4.5) on the bone/white surfaces */
+  --accent-text:#2E5200;      /* canopy -> deep green */
+  --pink-text:#9E0E4E;        /* jet-pink -> deep rose */
+  --blue-text:#0B5D82;        /* blue -> deep cyan-blue */
+  --terra-text:#93380C;       /* terracotta */
+  --clay-text:#6F4800;        /* clay -> bronze */
+  --moss-text:#3E5719;        /* moss deepened */
+}
+/* ---- LIGHT-MODE TEXT/LABEL ACCENT REMAPS ---- */
+html[data-theme="light"] .kicker,
+html[data-theme="light"] .secnum{color:var(--pink-text)}
+html[data-theme="light"] .move-num{color:var(--pink-text)}
+html[data-theme="light"] .move-link{color:var(--blue-text)}
+html[data-theme="light"] h2.sec .bl{color:var(--blue-text)}
+html[data-theme="light"] h2.sec .te{color:var(--terra-text)}
+html[data-theme="light"] .evidence b{color:var(--blue-text)}
+html[data-theme="light"] .t-blue{color:var(--blue-text);background:rgba(14,108,151,.10);border-color:rgba(14,108,151,.30)}
+html[data-theme="light"] .t-terra{color:var(--terra-text);background:rgba(168,65,15,.10);border-color:rgba(168,65,15,.30)}
+html[data-theme="light"] .t-clay{color:var(--clay-text);background:rgba(138,90,0,.10);border-color:rgba(138,90,0,.30)}
+html[data-theme="light"] .t-moss{color:var(--moss-text);background:rgba(76,107,31,.12);border-color:rgba(76,107,31,.30)}
+html[data-theme="light"] .t-pink{color:var(--pink-text);background:rgba(179,18,89,.09);border-color:rgba(179,18,89,.30)}
+html[data-theme="light"] .t-canopy{color:var(--accent-text);background:rgba(63,107,0,.10);border-color:rgba(63,107,0,.30)}
+/* SVG labels: repaint per-figure accent text colors */
+svg text.svg-terra{fill:var(--terra-text)}
+html[data-theme="light"] svg text.svg-canopy{fill:var(--accent-text)}
+html[data-theme="light"] svg text.svg-pink{fill:var(--pink-text)}
+html[data-theme="light"] svg text.svg-blue{fill:var(--blue-text)}
+html[data-theme="light"] svg text.svg-terra{fill:var(--terra-text)}
+html[data-theme="light"] svg text.svg-clay{fill:var(--clay-text)}
+html[data-theme="light"] svg text.svg-moss{fill:var(--moss-text)}
+html[data-theme="light"] svg text.svg-hazard{fill:var(--terra-text)}
+/* table header: darker green on light surface */
+html[data-theme="light"] table.data th{color:var(--accent-text)}
+/* rung price / proof stat / hm-val already use --accent-text (now deep green) */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(circle at 1px 1px,rgba(244,241,234,.035) 1px,transparent 0);background-size:4px 4px;pointer-events:none;z-index:1}
+html[data-theme="light"] body::before{background-image:radial-gradient(circle at 1px 1px,rgba(0,0,0,.03) 1px,transparent 0)}
+.mono{font-family:'JetBrains Mono',monospace}
+a{color:inherit}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1180px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand{font-family:Arial,sans-serif;font-weight:900;font-size:16px;letter-spacing:-.5px;margin-right:6px}
+.brand .imp{color:var(--ink)} .brand .able{color:var(--blue)}
+.brand .sep{color:var(--muted);font-family:'JetBrains Mono';font-size:11px;font-weight:400;margin-left:8px;letter-spacing:.1em}
+.tabs{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.tab{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:none;border:1px solid transparent;padding:7px 12px;border-radius:7px;cursor:pointer;transition:all .18s;white-space:nowrap}
+.tab:hover{color:var(--ink);border-color:var(--line)}
+.tab.active{color:var(--asphalt);background:var(--canopy);font-weight:700}
+html[data-theme="light"] .tab.active{color:var(--asphalt)}
+.nav-cta{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;padding:8px 14px;border-radius:7px;background:var(--blue);color:#04121f;text-decoration:none;white-space:nowrap}
+.theme-btn{background:none;border:1px solid var(--line);color:var(--muted);border-radius:7px;width:34px;height:32px;cursor:pointer;font-size:14px}
+
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px;position:relative;z-index:2}
+.view{display:none;padding:44px 0 70px;animation:fade .35s ease}
+.view.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* shared type */
+.kicker{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--jet-pink);margin-bottom:14px}
+h1.big{font-family:'Archivo Black',sans-serif;font-size:clamp(38px,6vw,68px);line-height:.94;letter-spacing:-.03em;text-transform:uppercase;margin-bottom:22px}
+h1.big .b{color:var(--accent-text);font-style:italic;display:inline-block;transform:skewX(-5deg)}
+h1.big .o{-webkit-text-stroke:2px var(--ink);color:transparent}
+h2.sec{font-family:'Archivo Black',sans-serif;font-size:clamp(26px,3.6vw,40px);line-height:.98;letter-spacing:-.02em;text-transform:uppercase;margin:8px 0 8px}
+h2.sec em{color:var(--accent-text);font-style:italic}
+h2.sec .bl{color:var(--blue)} h2.sec .te{color:var(--terra-text)}
+h3.sub{font-family:'Archivo Black',sans-serif;font-size:21px;text-transform:uppercase;letter-spacing:-.01em;margin:38px 0 14px}
+h3.sub em{color:var(--accent-text);font-style:italic}
+.lede{font-size:16.5px;color:var(--chalk);max-width:840px;margin-bottom:14px}
+.lede strong{color:var(--ink)}
+.secnum{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.25em;color:var(--jet-pink);margin-bottom:10px}
+.editorial{font-family:'Fraunces',serif;font-style:italic;font-size:20px;line-height:1.35;color:var(--chalk)}
+.editorial .em{color:var(--accent-text)}
+p.body{font-size:15px;color:var(--chalk);max-width:840px;margin-bottom:14px}
+p.body strong{color:var(--ink)}
+
+/* HERO */
+.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin:26px 0 8px;padding-top:22px;border-top:1px solid var(--line)}
+.hm-item{}
+.hm-val{font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:700;color:var(--accent-text)}
+.hm-label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-top:2px}
+
+/* MOVES (overview) */
+.moves{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:32px 0}
+.move{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;cursor:pointer;transition:all .2s;text-decoration:none;display:block}
+.move:hover{border-color:var(--accent-text);transform:translateY(-2px)}
+.move-num{font-family:'JetBrains Mono';font-size:11px;color:var(--jet-pink);letter-spacing:.15em;margin-bottom:10px}
+.move-title{font-family:'Archivo Black',sans-serif;font-size:16px;text-transform:uppercase;margin-bottom:8px;line-height:1.1}
+.move-desc{font-size:13.5px;color:var(--muted);line-height:1.5}
+.move-link{font-family:'JetBrains Mono';font-size:11px;color:var(--blue);margin-top:12px;text-transform:uppercase;letter-spacing:.08em}
+
+/* CTA row */
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{font-family:'JetBrains Mono';font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;padding:13px 22px;border-radius:8px;text-decoration:none;border:1px solid var(--line);cursor:pointer;transition:all .2s;background:none;color:var(--ink)}
+.btn:hover{border-color:var(--accent-text)}
+.btn.primary{background:var(--canopy);color:var(--asphalt);border-color:var(--accent-text)}
+.btn.blue{background:var(--blue);color:#04121f;border-color:var(--blue)}
+
+/* CARDS + GRID */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:22px 0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h4{font-family:'Archivo Black',sans-serif;font-size:15px;text-transform:uppercase;margin-bottom:10px;letter-spacing:-.01em}
+.card p{font-size:13.5px;color:var(--chalk);line-height:1.6}
+.card{margin-bottom:14px}
+.comp-head{display:flex;align-items:center;gap:14px;margin-bottom:10px;flex-wrap:wrap}
+.comp-head h3{font-family:'Archivo Black',sans-serif;font-size:19px;text-transform:uppercase;letter-spacing:-.01em;margin:0}
+.comp-head .tag{margin-bottom:0}
+.gap{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;margin-bottom:14px}
+.gap-hero{border-color:var(--canopy);box-shadow:0 0 0 1px var(--canopy) inset}
+.gap-head{display:flex;align-items:center;gap:14px;margin-bottom:12px;flex-wrap:wrap}
+.gap-head h3{font-family:'Archivo Black',sans-serif;font-size:17px;text-transform:uppercase;letter-spacing:-.01em;margin:0;flex:1;min-width:180px}
+.gap-head .tag{margin-bottom:0}
+.gap-num{font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:700;color:var(--accent-text)}
+.gap p{font-size:13.5px;color:var(--chalk);line-height:1.6;margin-bottom:8px}
+.gap p b,.card p b{color:var(--ink)}
+.card .tag{font-family:'JetBrains Mono';font-size:10px;text-transform:uppercase;letter-spacing:.1em;padding:3px 9px;border-radius:5px;display:inline-block;margin-bottom:12px}
+.t-canopy{background:rgba(212,255,61,.13);color:var(--accent-text);border:1px solid rgba(212,255,61,.3)}
+.t-blue{background:rgba(27,155,209,.13);color:var(--blue);border:1px solid rgba(27,155,209,.3)}
+.t-terra{background:rgba(196,82,31,.15);color:var(--terra-text);border:1px solid rgba(196,82,31,.35)}
+.t-clay{background:rgba(255,182,39,.13);color:var(--clay);border:1px solid rgba(255,182,39,.3)}
+.t-moss{background:rgba(123,170,62,.15);color:var(--moss);border:1px solid rgba(123,170,62,.3)}
+.t-pink{background:rgba(255,45,122,.13);color:var(--jet-pink);border:1px solid rgba(255,45,122,.3)}
+
+/* EVIDENCE LINE */
+.evidence{font-family:'JetBrains Mono';font-size:11.5px;color:var(--muted);border-left:2px solid var(--blue);padding-left:12px;margin:10px 0 18px;line-height:1.6}
+.evidence b{color:var(--blue-soft);font-weight:500}
+
+/* FIGURE */
+.fig{margin:26px 0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.fig svg{width:100%;height:auto;display:block}
+figcaption{font-family:'JetBrains Mono';font-size:11px;color:var(--muted);margin-top:14px;line-height:1.6;border-top:1px solid var(--line);padding-top:12px}
+.fig-scroll{overflow-x:auto}
+@media(max-width:700px){.fig-scroll svg{min-width:620px}}
+
+/* TABLE */
+.tbl-wrap{overflow-x:auto;margin:20px 0}
+table.data{width:100%;border-collapse:collapse;font-size:13px;min-width:640px}
+table.data th{background:var(--surface);color:var(--accent-text);font-family:'JetBrains Mono';font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:11px 13px;text-align:left;border-bottom:2px solid var(--canopy)}
+table.data td{padding:11px 13px;border-bottom:1px solid var(--line);color:var(--chalk);vertical-align:top;line-height:1.55}
+table.data tr:nth-child(even) td{background:color-mix(in srgb,var(--surface) 45%,transparent)}
+table.data td:first-child{color:var(--ink);font-weight:600}
+
+/* TOGGLE */
+.toggle{margin:18px 0}
+.toggle-btn{display:inline-flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 16px;cursor:pointer;font-family:'JetBrains Mono';font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--chalk);transition:all .2s}
+.toggle-btn:hover{border-color:var(--accent-text);color:var(--ink)}
+.toggle-chip{width:20px;height:20px;border-radius:5px;background:var(--card);border:1px solid var(--canopy);color:var(--accent-text);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0}
+.toggle-btn[aria-expanded="true"] .toggle-chip{background:var(--canopy);color:var(--asphalt)}
+.toggle-btn .vshow{display:inline}
+.toggle-btn[aria-expanded="true"] .vshow{display:none}
+.toggle-body{display:none;margin-top:14px;animation:fade .25s ease}
+.toggle-body.open{display:block}
+
+/* PILL LIST */
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.pill{font-family:'JetBrains Mono';font-size:11px;padding:3px 9px;border-radius:5px;background:var(--surface);border:1px solid var(--line);color:var(--chalk)}
+
+/* PATHS / PRICING */
+.ladder{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:24px 0}
+.rung{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column}
+.rung.feature{border-color:var(--accent-text);box-shadow:0 0 0 1px var(--canopy)}
+.rung-name{font-family:'Archivo Black',sans-serif;font-size:18px;text-transform:uppercase;margin-bottom:4px}
+.rung-price{font-family:'JetBrains Mono';font-size:15px;color:var(--accent-text);font-weight:700;margin-bottom:4px}
+.rung-scope{font-size:12px;color:var(--muted);margin-bottom:14px;min-height:32px}
+.rung ul{list-style:none;font-size:13px;color:var(--chalk);line-height:1.7;flex:1}
+.rung li{padding-left:16px;position:relative;margin-bottom:4px}
+.rung li::before{content:'+';position:absolute;left:0;color:var(--accent-text);font-weight:700}
+.rung .btn{margin-top:16px;text-align:center}
+
+/* FIT CARD */
+.fit-card{border-radius:12px;padding:22px;margin:14px 0;border:1px solid var(--line);background:var(--card)}
+.fit-yes{border-left:3px solid var(--canopy)}
+.fit-no{border-left:3px solid var(--clay)}
+.fit-card h4{font-family:'Archivo Black',sans-serif;font-size:14px;text-transform:uppercase;margin-bottom:8px}
+.fit-card p{font-size:13.5px;color:var(--chalk);line-height:1.6}
+
+/* PROOF CARD */
+.proof{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;margin-bottom:14px}
+.proof-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.proof-name{font-family:'Archivo Black',sans-serif;font-size:16px;text-transform:uppercase}
+.proof-stat{font-family:'JetBrains Mono';font-size:13px;color:var(--accent-text);font-weight:700}
+.proof-why{font-size:13.5px;color:var(--chalk);line-height:1.6;margin-top:6px}
+.proof-why b{color:var(--ink)}
+
+/* CALLOUT */
+.callout{background:linear-gradient(135deg,rgba(13,45,94,.35),rgba(27,155,209,.08));border:1px solid var(--blue);border-radius:14px;padding:28px;margin:26px 0}
+.callout .editorial{color:var(--bone)}
+html[data-theme="light"] .callout{background:linear-gradient(135deg,rgba(27,155,209,.1),rgba(212,255,61,.06))}
+html[data-theme="light"] .callout .editorial{color:var(--ink)}
+
+/* VIDEO */
+.video-wrap{position:relative;padding-bottom:56.25%;height:0;border-radius:12px;overflow:hidden;margin:22px 0;border:1px solid var(--line)}
+.video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%}
+
+/* FOOTER */
+.foot{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 60px}
+.foot-line{font-family:'JetBrains Mono';font-size:11px;color:var(--muted);line-height:1.7;max-width:900px}
+.foot-toggle{margin-top:14px}
+
+@media(max-width:760px){
+  .grid2,.grid3{grid-template-columns:1fr}
+  .nav-in{padding:10px 16px}
+  .wrap{padding:0 16px}
+  .tabs{width:100%;margin-left:0;order:3}
+}
+
+/* ECOSYSTEM TOWER */
+.tower{display:flex;flex-direction:column;gap:0;margin:24px 0}
+.floor{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:start}
+.floor.f-found{background:color-mix(in srgb,var(--terracotta) 8%,var(--card));border-color:color-mix(in srgb,var(--terracotta) 40%,var(--line))}
+.floor.f-next{border-color:color-mix(in srgb,var(--canopy) 45%,var(--line))}
+.floor-head .fnum{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.floor-head .fname{font-family:'Archivo Black',sans-serif;font-size:19px;line-height:1.05;text-transform:uppercase;margin:6px 0 10px;color:var(--ink)}
+.fbadge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:6px;border:1px solid var(--line);color:var(--muted);background:var(--surface)}
+.fbadge.b-run{color:var(--accent-text);border-color:color-mix(in srgb,var(--canopy) 45%,var(--line))}
+.fbadge.b-next{color:var(--accent-text);border-color:color-mix(in srgb,var(--canopy) 55%,var(--line));background:color-mix(in srgb,var(--canopy) 12%,var(--surface))}
+.fbadge.b-build{color:var(--terra-text);border-color:color-mix(in srgb,var(--terracotta) 45%,var(--line));background:color-mix(in srgb,var(--terracotta) 10%,var(--surface))}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:'JetBrains Mono',monospace;font-size:12px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--chalk);display:inline-flex;align-items:center;gap:8px;line-height:1.2}
+.chip .cid{color:var(--muted);font-size:11px}
+.chip .cnext{font-size:9px;letter-spacing:.1em;padding:2px 6px;border-radius:4px;background:var(--card);color:var(--muted);text-transform:uppercase}
+.chip.run{border-color:color-mix(in srgb,var(--canopy) 45%,var(--line));background:color-mix(in srgb,var(--canopy) 12%,var(--surface))}
+.chip.run .cid{color:var(--accent-text)}
+.chip.next{border-color:var(--canopy);background:var(--canopy);color:var(--asphalt);font-weight:600}
+.chip.next .cid{color:color-mix(in srgb,var(--asphalt) 70%,var(--canopy))}
+.chip.next .cnext{background:color-mix(in srgb,var(--asphalt) 15%,var(--canopy));color:var(--asphalt);font-weight:700}
+.chip.build{border-color:var(--terracotta);background:color-mix(in srgb,var(--terracotta) 12%,var(--surface));color:var(--terra-text)}
+.chip.build .cid{color:var(--terra-text)}
+.chip.build .cnext{background:color-mix(in srgb,var(--terracotta) 20%,var(--surface));color:var(--terra-text)}
+.chip.gated{opacity:.72}
+.gate{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--terra-text);text-align:center;padding:9px 12px;line-height:1.5}
+.gate .gline{display:inline-block;width:26px;height:1px;background:var(--terra-text);vertical-align:middle;margin-right:10px;opacity:.6}
+.tower-legend{display:flex;flex-wrap:wrap;gap:16px 20px;align-items:center;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.tower-legend .lg{display:inline-flex;align-items:center;gap:7px}
+.tower-legend .sw{width:13px;height:13px;border-radius:4px;border:1px solid var(--line)}
+.tower-legend .sw.run{background:color-mix(in srgb,var(--canopy) 12%,var(--surface));border-color:color-mix(in srgb,var(--canopy) 45%,var(--line))}
+.tower-legend .sw.next{background:var(--canopy);border-color:var(--canopy)}
+.tower-legend .sw.build{background:color-mix(in srgb,var(--terracotta) 12%,var(--surface));border-color:var(--terracotta)}
+.tower-legend .sw.gated{background:var(--surface)}
+.tower-legend .ems{margin-left:auto;color:var(--ink)}
+.tower-legend .ems b{color:var(--accent-text)}
+@media(max-width:760px){
+  .floor{grid-template-columns:1fr;gap:12px}
+  .floor-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .floor-head .fname{margin:0}
+  .tower-legend .ems{margin-left:0;width:100%}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="nav-in">
+  <span class="brand"><span class="imp">IMPACT</span><span class="able">ABLE</span><span class="sep">/// Intelligence Room</span></span>
+  <div class="tabs">
+    <button class="tab active" data-v="overview">Overview</button>
+    <button class="tab" data-v="whitespace">White Space</button>
+    <button class="tab" data-v="targeting">Targeting</button>
+    <button class="tab" data-v="ecosystem">Ecosystem</button>
+    <button class="tab" data-v="howitworks">How It Works</button>
+    <button class="tab" data-v="paths">Paths Forward</button>
+  </div>
+  <button class="theme-btn" id="themeBtn" title="Toggle theme">☾</button>
+  <a class="nav-cta" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book a call</a>
+</div></nav>
+<div class="wrap">
+<!-- ══════════════════════════ OVERVIEW ══════════════════════════ -->
+<section class="view active" id="overview">
+  <div class="kicker">Demand Plan · Prepared for Superhuman AI · August 2026</div>
+  <h1 class="big">You sell attention.<br>Nobody has <span class="b">qualified</span><br>the buyers of it.</h1>
+  <p class="lede">Superhuman AI already creates demand better than almost anyone in the category. The editorial brand, Zain's audience, the daily newsletter. What is not yet running is the layer that turns that attention into booked advertiser conversations: a paid motion that qualifies the demand-gen leaders who buy media, captures the ones already searching, and attaches the CRM attribution you ask your own advertisers to run. That is the whole play. Build the middle of the funnel, then let it compound.</p>
+
+  <div class="hero-meta">
+    <div class="hm-item"><div class="hm-val">2M+</div><div class="hm-label">Subscribers, two properties</div></div>
+    <div class="hm-item"><div class="hm-val">45%+</div><div class="hm-label">Open rate vs 34% avg</div></div>
+    <div class="hm-item"><div class="hm-val">5</div><div class="hm-label">White space gaps found</div></div>
+    <div class="hm-item"><div class="hm-val">Cold Start</div><div class="hm-label">No Connect layer yet</div></div>
+  </div>
+
+  <h3 class="sub">The <em>sequence</em>, in five moves</h3>
+  <div class="moves">
+    <a class="move" data-goto="whitespace">
+      <div class="move-num">MOVE 01</div>
+      <div class="move-title">Own the lane nobody claimed</div>
+      <div class="move-desc">The category is saturated on seven messaging themes. The white space is attribution, and it is unclaimed by every competitor including the ones larger than you.</div>
+      <div class="move-link">White Space &rarr;</div>
+    </a>
+    <a class="move" data-goto="targeting">
+      <div class="move-num">MOVE 02</div>
+      <div class="move-title">Qualify the media buyer</div>
+      <div class="move-desc">Reach demand-gen and performance leaders at B2B AI and SaaS companies with firmographic precision. Plus the peer group nobody targets: newsletter operators.</div>
+      <div class="move-link">Targeting &rarr;</div>
+    </a>
+    <a class="move" data-goto="ecosystem">
+      <div class="move-num">MOVE 03</div>
+      <div class="move-title">Fill the missing middle</div>
+      <div class="move-desc">Create runs strong. Connect and Intelligence are the gaps. That is where the advertiser buyer gets qualified and where the attribution story gets built.</div>
+      <div class="move-link">Ecosystem &rarr;</div>
+    </a>
+    <a class="move" data-goto="howitworks">
+      <div class="move-num">MOVE 04</div>
+      <div class="move-title">Run it as one motion</div>
+      <div class="move-desc">LinkedIn as the signals hub. Google captures in-market demand. The signal layer and HubSpot sync turn engagement into named accounts and influenced pipeline.</div>
+      <div class="move-link">How It Works &rarr;</div>
+    </a>
+    <a class="move" data-goto="paths">
+      <div class="move-num">MOVE 05</div>
+      <div class="move-title">Start small, earn the scale</div>
+      <div class="move-desc">One channel, one buying motion, proven before it expands. Honest about where we fit and where we do not.</div>
+      <div class="move-link">Paths Forward &rarr;</div>
+    </a>
+  </div>
+
+  <div class="cta-row">
+    <a class="btn primary" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book a strategy call</a>
+    <button class="btn blue" data-goto="whitespace">See the white space</button>
+  </div>
+</section>
+
+<!-- ══════════════════════════ WHITE SPACE ══════════════════════════ -->
+<section class="view" id="whitespace">
+  <div class="secnum">01 // COMPETITIVE WHITE SPACE</div>
+  <h2 class="sec">A category talking <em>past itself</em></h2>
+  <p class="lede">Five competitors, one message. TLDR, The Rundown AI, The Neuron, Morning Brew, and the beehiiv network all lead with the same claims. A buyer who has requested three media kits has heard every one of them before your pitch begins. The opportunity is not a better version of those claims. It is the ground none of them stand on. Here is exactly who we looked at, what they all say, and the territory left open.</p>
+
+  <h3 class="sub">Who we <em>looked at</em></h3>
+  <p class="body">Five competitors, selected for direct audience and buyer overlap with Superhuman AI's advertiser. TLDR was named by Khizer. The Rundown AI is the closest twin. The Neuron leans operator and marketer, now inside a B2B media parent. Morning Brew is the enterprise B2B reference. beehiiv is the network Superhuman AI itself buys on.</p>
+
+  <div class="card">
+    <div class="comp-head"><h3>TLDR</h3><span class="tag t-blue">Strongest execution</span></div>
+    <p><b>8M+ readers across 14 editions</b> (flagship ~1.6M, TLDR AI ~1.1M, both ~47% open; 42%+ network average). Founded 2018 by Dan Ni, the largest developer-focused daily network. Positions as native advertising at social-media scale with newsletter trust.</p>
+    <p>The hook is real craft: <b>only 3 advertisers max per issue, their team writes your ad in the editorial voice, and a dedicated CSM owns your KPIs.</b> Named case studies (Clerk, Paragon, Bland AI), a performance narrative up to 52x ROI. Primary sponsorship runs about $3,000 per issue with a 3-issue minimum per their sponsor kit; third-party references put larger buys at $6,000 to $24,000 per send.</p>
+    <div class="tbl-wrap"><table class="data"><tbody>
+      <tr><td>Target audience</td><td>Engineers, data scientists, PMs, designers, plus marketing and exec buyers. 30% US, 10% UK, 10% Canada, ~50% EU. Skews 25 to 44.</td></tr>
+      <tr><td>Claimed differentiators</td><td>Multi-vertical network; in-house copywriting; dedicated CSM; performance framing; reaches engineers not on social.</td></tr>
+      <tr><td>Pricing</td><td>~$3K/issue primary, 3-issue minimum, $3K single test. CPM $7 to $26 (Product Hunt comparison).</td></tr>
+      <tr><td>Proof and presence</td><td>Named cases (Clerk, Paragon, Bland AI 52x). Advertiser quotes on lead volume and warm enterprise conversations.</td></tr>
+      <tr><td>Where vulnerable</td><td>Developer skew dilutes exec concentration; seniority spread thin across 14 editions; reports clicks and traffic influence, no CRM-connected attribution.</td></tr>
+    </tbody></table></div>
+    <div class="evidence"><b>Strategic read.</b> The best execution in the set. The vulnerability is audience composition and the same attribution ceiling as everyone else. Superhuman AI counters on single-voice consistency and seniority concentration at one flagship.</div>
+  </div>
+
+  <div class="card">
+    <div class="comp-head"><h3>The Rundown AI</h3><span class="tag t-canopy">Closest twin</span></div>
+    <p><b>2M+ subscribers, the largest single AI newsletter audience. 51.7% open, 2.5% click, 80%+ US.</b> Founded 2022 to 2023 by Rowan Cheung, ex-Product Hunt growth lead. Bootstrapped, $7M to $10M annual revenue entirely from advertising. Positions on quality over raw numbers, straight to the inbox.</p>
+    <p>Leads with the <b>highest stated open rate, 45% C-level or founder audience, 87% actively integrating AI, and 80%+ repeat sponsors.</b> Trusted by Google Cloud, Zapier, Salesforce, IBM. Books out months ahead. A second product, Rundown University at $1,000/yr, is approaching half of revenue.</p>
+    <div class="tbl-wrap"><table class="data"><tbody>
+      <tr><td>Target audience</td><td>Founders, executives, senior engineers, product builders. Readers at Microsoft, Meta, NASA, Tesla, Apple, Google. 83% hold higher degrees.</td></tr>
+      <tr><td>Claimed differentiators</td><td>Highest open rate; senior audience; weekly list cleaning; sells out months ahead; native voice.</td></tr>
+      <tr><td>Pricing</td><td>Custom-quoted, contact for pricing. Multiple formats by goal and budget.</td></tr>
+      <tr><td>Proof and presence</td><td>Named advertiser logos (Google Cloud, Zapier, Salesforce). Founder-led organic growth engine.</td></tr>
+      <tr><td>Where vulnerable</td><td>No named-metric advertiser cases (renewal rate without a face); single product line; near-identical audience to Superhuman AI.</td></tr>
+    </tbody></table></div>
+    <div class="evidence"><b>Strategic read.</b> The closest competitor by audience. Wins on raw open rate and repeat-sponsor proof. The opening is named, quantified proof: an 80%+ renewal statistic is weaker in a buyer evaluation than Google renewed four times and Wispr Flow tracked $3.9M.</div>
+  </div>
+
+  <div class="card">
+    <div class="comp-head"><h3>The Neuron</h3><span class="tag t-blue">Only cross-channel gesture</span></div>
+    <p><b>700,000+ subscribers, 45% open.</b> Founded 2023 by Noah Edelman and Pete Huang, acquired by TechnologyAdvice in January 2025 and now inside a 40+ newsletter B2B parent. Positions as the number-one daily where the AI-curious stay sharp, casual and accessible.</p>
+    <p>Claims <b>ads written in-voice deliver 10x more clicks</b>, and via the parent, <b>Brand-to-Demand retargeting across the ecosystem</b>. That is the one cross-channel mention in the entire set, which is why it matters here.</p>
+    <div class="tbl-wrap"><table class="data"><tbody>
+      <tr><td>Target audience</td><td>Engineers, founders, researchers, IT, operators. Readers at Tesla, Salesforce, Google, Microsoft, Apple. Marketing and ops leaning.</td></tr>
+      <tr><td>Claimed differentiators</td><td>Distinct casual voice; engaged operator readership; parent-ecosystem retargeting and 40+ newsletter network.</td></tr>
+      <tr><td>Pricing</td><td>Sales-led, ecosystem packages. Not public.</td></tr>
+      <tr><td>Proof and presence</td><td>Founder acquisition story; parent adds enterprise sales infrastructure and multi-property reach.</td></tr>
+      <tr><td>Where vulnerable</td><td>Post-acquisition voice risk (both founders departed); retargeting stops at impressions; not AI-exclusive within the parent.</td></tr>
+    </tbody></table></div>
+    <div class="evidence"><b>Strategic read.</b> Their retargeting story is ecosystem impression retargeting, not CRM-connected influenced revenue, so it sharpens the white space rather than closing it. Superhuman AI can still own the deal-level attribution claim outright.</div>
+  </div>
+
+  <div class="card">
+    <div class="comp-head"><h3>Morning Brew (B2B suite)</h3><span class="tag t-clay">Enterprise benchmark</span></div>
+    <p><b>4M+ flagship subscribers, 50%+ open. Eight professional newsletters</b> (Marketing Brew, IT Brew, CFO Brew, HR Brew, Tech Brew, Retail Brew and more). Founded 2015, majority stake acquired by Insider at ~$75M in 2020. B2B division ~$25M revenue in 2024. Positions on function-specific targeting via cross-pollination.</p>
+    <p>The hook is <b>function precision plus an enterprise sales team, podcasts, and events.</b> Primary flagship placements are referenced at $30K to $50K+. A different tier and a budget alternative, not a like-for-like AI competitor.</p>
+    <div class="tbl-wrap"><table class="data"><tbody>
+      <tr><td>Target audience</td><td>Business professionals across marketing, HR, tech, IT, finance, retail, healthcare. Broad, not AI-native.</td></tr>
+      <tr><td>Claimed differentiators</td><td>Portfolio breadth and function precision; in-house sales team; multi-format (newsletter, podcast, events).</td></tr>
+      <tr><td>Pricing</td><td>Opens-based. Primary flagship ~$30K to $50K+. Suite and package buys. Sales-led.</td></tr>
+      <tr><td>Proof and presence</td><td>Deep brand recognition, 180+ historical ad partners, established case-study and events infrastructure.</td></tr>
+      <tr><td>Where vulnerable</td><td>Not AI-specific; longer lead times; suite pricing friction; premium floor excludes smaller advertisers.</td></tr>
+    </tbody></table></div>
+    <div class="evidence"><b>Strategic read.</b> Wins on function targeting and enterprise trust. Superhuman AI wins on AI-native concentration and a lower entry point for AI-tool advertisers who would be diluted inside a general business brief.</div>
+  </div>
+
+  <div class="card">
+    <div class="comp-head"><h3>beehiiv Ad Network</h3><span class="tag t-moss">The channel you use</span></div>
+    <p><b>50M+ aggregate network reach, performance-priced (CPC/CPL).</b> A newsletter platform and programmatic network spanning thousands of publishers. One buy places across many titles at once. Positions on scale and simplicity.</p>
+    <p>Not a like-for-like editorial rival. It is the network Superhuman AI itself buys on for subscriber growth, which makes Khizer a customer. It belongs here because it <b>anchors the buyer's expectation of what network newsletter advertising costs and delivers.</b></p>
+    <div class="tbl-wrap"><table class="data"><tbody>
+      <tr><td>Target audience</td><td>Advertisers who want reach and efficiency over a single premium voice. Also operators growing their own lists.</td></tr>
+      <tr><td>Claimed differentiators</td><td>Network scale; automated matching; performance model; the OS many newsletters run on.</td></tr>
+      <tr><td>Pricing</td><td>Performance (CPC/CPL). CPM set by the network on network buys.</td></tr>
+      <tr><td>Proof and presence</td><td>Case studies across publishers, including Superhuman AI's own subscriber-growth case (5,000 to 10,000/month).</td></tr>
+      <tr><td>Where vulnerable</td><td>Quality variance across publishers; no single voice; trades curation for scale.</td></tr>
+    </tbody></table></div>
+    <div class="evidence"><b>Strategic read.</b> A premium single-voice placement must justify itself against beehiiv's scale-and-efficiency default. That justification is exactly the named-proof and attribution story below.</div>
+  </div>
+
+  <h3 class="sub">What <em>everyone</em> says</h3>
+  <p class="body">Seven claims recur across the five. A claim made by three or more is table stakes: it cannot tell anyone apart. A buyer who has pulled media kits from TLDR and The Rundown has heard all seven before Superhuman AI speaks.</p>
+
+  <div class="fig fig-scroll">
+    <svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Saturated messaging versus available white space">
+      <text x="18" y="26" class="mono svg-hazard" fill="var(--hazard)" font-size="12" font-family="JetBrains Mono, monospace" font-weight="700">SATURATED TERRITORY</text>
+      <text x="410" y="26" class="mono svg-canopy" fill="var(--accent-text)" font-size="12" font-family="JetBrains Mono, monospace" font-weight="700">OPEN LANES</text>
+      <rect x="14" y="40" width="330" height="280" rx="10" fill="none" stroke="var(--hazard)" stroke-opacity="0.5"/>
+      <g font-family="Inter, sans-serif" font-size="13" fill="var(--chalk)">
+        <text x="34" y="76">Open rate superiority</text><text class="svg-hazard" x="300" y="76" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--hazard)">5/5</text>
+        <text x="34" y="106">Decision-maker audience</text><text class="svg-hazard" x="300" y="106" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--hazard)">5/5</text>
+        <text x="34" y="136">Editorial copy included</text><text class="svg-clay" x="300" y="136" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--clay)">4/5</text>
+        <text x="34" y="166">Scarcity, limited slots</text><text class="svg-clay" x="300" y="166" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--clay)">3/5</text>
+        <text x="34" y="196">Inbox over the algorithm</text><text class="svg-clay" x="300" y="196" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--clay)">3/5</text>
+        <text x="34" y="226">Better than LinkedIn</text><text class="svg-clay" x="300" y="226" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--clay)">2/5</text>
+        <text x="34" y="256">Renewal rate proof</text><text class="svg-clay" x="300" y="256" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--clay)">3/5</text>
+        <text x="34" y="296" font-style="italic" fill="var(--muted)" font-size="11">Every buyer has heard all seven.</text>
+      </g>
+      <rect x="376" y="40" width="330" height="280" rx="10" fill="none" stroke="var(--canopy)"/>
+      <g font-family="Inter, sans-serif" font-size="13" fill="var(--ink)">
+        <text x="396" y="76">Account-level audience proof</text>
+        <text x="396" y="106">The advertiser's own full funnel</text>
+        <text x="396" y="136">The subscriber-acquisition buyer</text>
+        <text x="396" y="166">CRM attribution infrastructure</text>
+        <text x="396" y="196">Reaching the skeptical buyer</text>
+      </g>
+      <line x1="388" y1="220" x2="694" y2="220" stroke="var(--line)"/>
+      <text class="svg-canopy" x="396" y="250" font-family="Fraunces, serif" font-style="italic" font-size="15" fill="var(--accent-text)">Nobody has claimed these.</text>
+      <text x="396" y="274" font-family="Inter, sans-serif" font-size="12" fill="var(--muted)">Including the competitors larger than you.</text>
+    </svg>
+    <figcaption>Saturation counts reflect how many of the five analyzed competitors make each claim in their public media kit or advertise pages. A claim made by 3+ competitors is table stakes, not differentiation. This is an assessment of public positioning, not audience quality.</figcaption>
+  </div>
+
+  <div class="tbl-wrap">
+    <table class="data">
+      <thead><tr><th>Saturated theme</th><th>Who says it</th><th>Example language</th></tr></thead>
+      <tbody>
+        <tr><td>Open-rate superiority</td><td>All five</td><td>51.7% (Rundown), 47% (TLDR), 45% (Neuron), 50%+ (Brew)</td></tr>
+        <tr><td>Decision-maker audience</td><td>All five</td><td>45% C-level or founder; reach decision-makers; execs and builders</td></tr>
+        <tr><td>Native, in-voice copy</td><td>TLDR, Rundown, Neuron, Brew</td><td>Our team writes your ad in our editorial voice</td></tr>
+        <tr><td>Scarcity, limited slots</td><td>TLDR, Rundown, Superhuman</td><td>Only 3 advertisers max; spots are limited; books months ahead</td></tr>
+        <tr><td>Inbox beats the algorithm</td><td>Rundown, Neuron, TLDR</td><td>Straight to the inbox; reach people not on social</td></tr>
+        <tr><td>Better or complementary to LinkedIn</td><td>TLDR, Superhuman</td><td>Our CTO reads us but not LinkedIn; outperformed Meta on quality</td></tr>
+        <tr><td>Repeat-sponsor / renewal proof</td><td>Rundown, TLDR, Superhuman</td><td>80%+ repeat sponsors; Google renewed four times</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="body">These seven are the price of entry, not a way to win. Leading a Superhuman AI pitch with open rate, seniority percentage, or scarcity is a matching exercise. The differentiation has to come from the one territory nobody occupies.</p>
+
+  <h3 class="sub">What <em>nobody</em> says</h3>
+  <p class="body">Five gaps in the category's messaging and capability, each a real advertiser need going unaddressed. Four rate High. One is the single biggest opening in the category.</p>
+
+  <div class="gap">
+    <div class="gap-head"><span class="gap-num">01</span><h3>Account-level audience proof</h3><span class="tag t-canopy">High</span></div>
+    <p><b>The gap.</b> Every media kit asserts a seniority percentage. None can show which named companies and roles actually saw the placement.</p>
+    <p><b>Why it matters.</b> The advertiser has to answer their CFO's question: who exactly did we reach. A percentage of a list is not an account list. LinkedIn answers this natively; newsletters do not.</p>
+    <div class="evidence"><b>Evidence.</b> Superhuman AI's own audience page breaks seniority down precisely because buyers demand it, yet no publisher in the set closes the loop to named accounts.</div>
+  </div>
+
+  <div class="gap">
+    <div class="gap-head"><span class="gap-num">02</span><h3>The advertiser's own funnel</h3><span class="tag t-canopy">High</span></div>
+    <p><b>The gap.</b> Competitors frame value as reach and clicks into their audience. Nobody frames the newsletter as one layer inside the advertiser's multi-channel funnel.</p>
+    <p><b>Why it matters.</b> A sophisticated advertiser running LinkedIn, Google, and Meta does not want another isolated channel. They want to know how newsletter reach feeds retargeting and lifts branded search.</p>
+    <div class="evidence"><b>Evidence.</b> Superhuman AI's vs-LinkedIn page gestures at the halo effect but presents it as an argument, not a measurable capability. The Neuron's parent, TechnologyAdvice, is the one competitor to mention cross-channel work, with Brand-to-Demand ecosystem retargeting, and it stops at impressions rather than deal-level attribution. The measurable version is still unclaimed.</div>
+  </div>
+
+  <div class="gap">
+    <div class="gap-head"><span class="gap-num">03</span><h3>The subscriber-acquisition buyer</h3><span class="tag t-clay">Medium</span></div>
+    <p><b>The gap.</b> Newsletter operators buying placements to grow their own lists are a defined, growing segment with different KPIs (cost per subscriber, acquired open rate, retention). No competitor speaks to them.</p>
+    <p><b>Why it matters.</b> This buyer understands the product intimately and has recurring budget. Reaching them requires operator-specific language nobody uses.</p>
+    <div class="evidence"><b>Evidence.</b> Superhuman AI added 5,000 to 10,000 subscribers a month through the beehiiv network (beehiiv case study, June 2025), which places Khizer's own team squarely in this category.</div>
+  </div>
+
+  <div class="gap gap-hero">
+    <div class="gap-head"><span class="gap-num">04</span><h3>CRM-connected attribution</h3><span class="tag t-canopy">Biggest gap</span></div>
+    <p><b>The gap.</b> Every competitor promises per-send reporting (clicks, opens). None offers CRM-connected, influenced-pipeline measurement tied to closed revenue.</p>
+    <p><b>Why it matters.</b> The CFO approving a media budget wants to know if deals came from it. This is the single gap most likely to push a data-driven buyer toward channels with native attribution.</p>
+    <div class="evidence"><b>Evidence.</b> The strongest ROI story in the category, Superhuman AI's own Wispr Flow at $3.9M tracked over 12 months, was measured by the advertiser, not provided by the publisher. The Neuron's parent offers ecosystem retargeting but not deal-level attribution. The capability the whole market lacks is available to whoever builds it first.</div>
+  </div>
+
+  <div class="gap">
+    <div class="gap-head"><span class="gap-num">05</span><h3>The skeptical or unaware advertiser</h3><span class="tag t-canopy">High</span></div>
+    <p><b>The gap.</b> Newsletter advertising is sold almost entirely through inbound and referral. The performance marketers who are skeptical of, or unaware of, the channel are never reached, because no publisher runs outbound paid media to find them.</p>
+    <p><b>Why it matters.</b> The total addressable advertiser market is far larger than the pool that already believes in newsletters. Whoever reaches the skeptics first expands the category on their own terms.</p>
+    <div class="evidence"><b>Evidence.</b> No LinkedIn Insight Tag was observed on the advertise site, consistent with no paid LinkedIn running toward advertiser acquisition. This is the channel Impactable is built to run. Verify in Campaign Manager before launch.</div>
+  </div>
+
+  <h3 class="sub">The core pain we are <em>best positioned</em> to solve</h3>
+  <p class="body">The five gaps converge on one advertiser pain, and it is the one Superhuman AI is uniquely credible solving. The advertiser needs to show their CFO the newsletter spend produced pipeline. Clicks and open rates do not answer that. The strongest evidence in the category that newsletters produce attributable revenue is Superhuman AI's own Wispr Flow case, and the advertiser did that attribution, not the publisher. That is the pain and the proof in one place.</p>
+  <div class="grid2">
+    <div class="card"><span class="tag t-canopy">Pain 01</span><h4>The attribution credibility problem</h4><p>The buyer cannot take clicks back to their leadership. A CRM-connected influenced-pipeline layer, tied to their real sales cycle, closes the gap no competitor has closed, and Superhuman AI is the one publisher whose own best case study already proves the discipline works.</p></div>
+    <div class="card"><span class="tag t-blue">Pain 02</span><h4>The multi-channel integration gap</h4><p>Sophisticated advertisers want to know how newsletter spend interacts with LinkedIn retargeting and branded search lift. No publisher provides the framing or the infrastructure. An advertiser who gets that answer has a stronger internal case and a longer relationship.</p></div>
+    <div class="card"><span class="tag t-clay">Pain 03</span><h4>The discovery problem</h4><p>Fit-right B2B software evaluates LinkedIn, Google, and Meta because those come with native attribution. Newsletter advertising needs the brand to already believe in the channel. Nobody reaches the buyer at the awareness stage, before the shortlist forms.</p></div>
+    <div class="card"><span class="tag t-moss">Pain 04</span><h4>Khizer's own acquisition</h4><p>Cost per subscriber, acquired open rate, and 30-day retention, currently run through cross-promotion. Reaching newsletter operators and growth leaders with firmographic precision is a gap in Superhuman AI's own stack, not only in advertiser acquisition.</p></div>
+  </div>
+
+  <h3 class="sub">What that means for <em>targeting</em></h3>
+  <p class="body">The white space is not abstract. It names exactly who to reach and with what message. Each gap points at a buyer, and the full architecture is built out in the Targeting tab.</p>
+  <div class="tbl-wrap">
+    <table class="data">
+      <thead><tr><th>White space gap</th><th>Who it points at</th><th>The message that lands</th></tr></thead>
+      <tbody>
+        <tr><td>CRM-connected attribution</td><td>Heads of Performance Marketing and Demand Gen at B2B AI and SaaS</td><td>Here is what a $3.9M attributed year looks like, and how you run the same attribution on your first campaign</td></tr>
+        <tr><td>The advertiser's own funnel</td><td>CMOs and VPs Marketing at Series A-C AI companies</td><td>Newsletter reach as one measured layer inside your funnel, not another isolated buy</td></tr>
+        <tr><td>The subscriber-acquisition buyer</td><td>Growth leads at newsletter operators and B2B media companies</td><td>The peer group nobody targets; operator-specific language and KPIs</td></tr>
+        <tr><td>The skeptical or unaware buyer</td><td>Performance marketers outside the inbound and referral pool</td><td>Outbound LinkedIn to the skeptics no publisher currently reaches</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout">
+    <p class="editorial">The claim to own is not a louder open rate. It is this: <span class="em">the newsletter that sells attribution to its advertisers is the one that can prove it on its own advertiser acquisition.</span></p>
+  </div>
+
+  <div class="cta-row">
+    <button class="btn primary" data-goto="targeting">Who we would target &rarr;</button>
+    <a class="btn" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book a call</a>
+  </div>
+</section>
+
+<!-- ══════════════════════════ TARGETING ══════════════════════════ -->
+<section class="view" id="targeting">
+  <div class="secnum">02 // AUDIENCE TARGETING</div>
+  <h2 class="sec">The order <em>is</em> the strategy</h2>
+  <p class="lede">With no warm LinkedIn audience running today, this is a cold start. That does not mean starting with cold. It means Month 1 spend does double duty: reaching qualified buyers and manufacturing the warm pool that makes Month 3 far cheaper. Warm converts at three to four times cold, at a fraction of the cost per lead. So we build the warm pool first, then let it carry the weight.</p>
+
+  <div class="fig fig-scroll">
+    <svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Audience efficiency ladder by cost per lead">
+      <text x="18" y="26" class="mono" fill="var(--muted)" font-size="11" font-family="JetBrains Mono, monospace">COST PER LEAD BY AUDIENCE TIER · lower is better</text>
+      <g font-family="Inter, sans-serif" font-size="13">
+        <text class="svg-canopy" x="18" y="72" fill="var(--accent-text)">Warm 1P BOFU</text>
+        <rect x="150" y="60" width="90" height="18" rx="4" fill="var(--canopy)"/>
+        <text x="250" y="73" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">$75 - $150</text>
+        <text class="svg-canopy" x="18" y="122" fill="var(--accent-text)">Warm 1P MOFU</text>
+        <rect x="150" y="110" width="150" height="18" rx="4" fill="var(--canopy)" opacity="0.75"/>
+        <text x="310" y="123" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">$120 - $250</text>
+        <text class="svg-blue" x="18" y="172" fill="var(--blue)">Intent + Fit ABM</text>
+        <rect x="150" y="160" width="245" height="18" rx="4" fill="var(--blue)"/>
+        <text x="405" y="173" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">$250 - $400</text>
+        <text class="svg-terra" x="18" y="222" fill="var(--terracotta)">Selective Cold</text>
+        <rect x="150" y="210" width="380" height="18" rx="4" fill="var(--terracotta)"/>
+        <text x="540" y="223" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--muted)">$300 - $600+</text>
+      </g>
+      <line x1="150" y1="250" x2="150" y2="268" stroke="var(--line)"/>
+      <text x="150" y="284" font-family="JetBrains Mono, monospace" font-size="10" fill="var(--muted)">cheaper</text>
+      <text x="690" y="284" font-family="JetBrains Mono, monospace" font-size="10" fill="var(--muted)" text-anchor="end">costlier</text>
+    </svg>
+    <figcaption>CPL bands from Impactable's 200+ B2B SaaS account dataset. These are reference ranges, not a Superhuman AI forecast. Actual CPL depends on offer, creative, and audience quality. Multi-touch accounts convert to pipeline at 3x or more the rate of single-touch.</figcaption>
+  </div>
+
+  <h3 class="sub">Three tiers, built in <em>this</em> order</h3>
+  <div class="grid3">
+    <div class="card">
+      <span class="tag t-canopy">Tier 1 · Warm</span>
+      <h4>Build from Day 1</h4>
+      <p>Site visitors on the advertise subdomain and LinkedIn ad engagers, each filtered to ICP seniority and function so consumer subscribers never dilute the pool. Plus a HubSpot upload of past media-kit requesters and prior sponsor contacts for immediate BOFU sequencing.</p>
+    </div>
+    <div class="card">
+      <span class="tag t-blue">Tier 2 · ABM</span>
+      <h4>Named accounts</h4>
+      <p>Two lists: B2B AI and SaaS companies at 50 to 500 employees, and the peer group nobody targets, newsletter operators and B2B media companies. Person-level filters layered on top. Bounded delivery makes this the most efficient paid layer on a lean budget.</p>
+    </div>
+    <div class="card">
+      <span class="tag t-terra">Tier 3 · Cold</span>
+      <h4>One at a time</h4>
+      <p>Performance marketers at B2B AI and SaaS first, the largest volume persona and the direct answer to Gap 5. CMOs at Series A-C AI companies in Month 2. Growth leads at media companies best served through ABM rather than broad cold.</p>
+    </div>
+  </div>
+
+  <div class="callout">
+    <p class="editorial">The highest-intent audience in the whole build is the one no competitor targets: <span class="em">growth leads at newsletter companies, buying placements to grow their own lists.</span> That is Khizer's peer group, and it runs best as a named account list.</p>
+  </div>
+
+  <h3 class="sub">Cold LinkedIn filters to capture the <em>core personas</em></h3>
+  <p class="body">The exact native filter sets for the two cold personas. Audience Expansion off and LinkedIn Audience Network off on both, always. Ideal cold audience is roughly 150K. Under 10K stalls, over 500K dilutes. If a persona builds below 45K, it moves into the ABM structure rather than broadening filters to hit a comfortable number. A specialized buyer in a thin category does not owe us a cold audience.</p>
+  <div class="tbl-wrap">
+    <table class="data">
+      <thead><tr><th>Filter</th><th>Cold-A · Performance Marketers (Month 1)</th><th>Cold-B · CMOs / VPs Marketing (Month 2)</th></tr></thead>
+      <tbody>
+        <tr><td>Title keywords</td><td>"demand generation", "performance marketing", "paid acquisition", "growth marketing", "paid media"</td><td>"chief marketing officer", "VP marketing", "head of marketing", "VP demand generation"</td></tr>
+        <tr><td>Seniority</td><td>Director, VP, CXO</td><td>VP, CXO</td></tr>
+        <tr><td>Function</td><td>Marketing</td><td>Marketing</td></tr>
+        <tr><td>Industry</td><td>Software, Internet, IT Services</td><td>Software, Computer Software, Internet</td></tr>
+        <tr><td>Company size</td><td>51-200, 201-500, 501-1,000</td><td>11-50, 51-200, 201-500</td></tr>
+        <tr><td>Signal / skill overlay</td><td>Member Skills: LinkedIn Ads, Paid Social, Demand Generation</td><td>Clay: funding stage Series A-C before upload</td></tr>
+        <tr><td>Est. size</td><td>80K - 150K</td><td>50K - 90K</td></tr>
+        <tr><td>Build defaults</td><td>Audience Expansion OFF · Audience Network OFF</td><td>Audience Expansion OFF · Audience Network OFF</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 class="sub">Google search traffic to <em>capture</em></h3>
+  <p class="body">Category search volume is modest, so prioritize by intent, not volume. Start with the high-intent block on Exact and Phrase match. Publishers rarely run search here, so the category-defining terms are cheap to own. Match the landing page to the query rather than sending everything to the homepage: high-intent advertiser queries to the sponsorship page, comparison queries to the vs-LinkedIn page, ROI queries to the Wispr Flow proof.</p>
+  <div class="tbl-wrap">
+    <table class="data">
+      <thead><tr><th>Keyword</th><th>Intent</th><th>Why it matters</th></tr></thead>
+      <tbody>
+        <tr><td>advertise in AI newsletter</td><td>High</td><td>Category-defining; low competition because publishers rarely run search. Own it.</td></tr>
+        <tr><td>B2B newsletter advertising</td><td>High</td><td>Broad category; captures all newsletter ad buyers regardless of AI focus.</td></tr>
+        <tr><td>newsletter sponsorship B2B</td><td>High</td><td>"Sponsorship" signals editorial-context awareness. High-quality click.</td></tr>
+        <tr><td>TLDR advertising alternative</td><td>High</td><td>Competitor conquest; final evaluation stage. Bid against TLDR brand terms.</td></tr>
+        <tr><td>reach tech decision makers advertising</td><td>High</td><td>Competes with LinkedIn Ads; differentiate on editorial quality and CPM.</td></tr>
+        <tr><td>Superhuman AI advertise [brand]</td><td>High</td><td>Brand defense, mandatory. Prevent competitor capture of branded queries.</td></tr>
+        <tr><td>newsletter advertising ROI</td><td>Medium</td><td>Maps to the attribution gap; land on the Wispr Flow influenced-revenue proof.</td></tr>
+        <tr><td>LinkedIn ads vs newsletter advertising</td><td>Medium</td><td>The vs-LinkedIn page is built for this; bid to own it.</td></tr>
+        <tr><td>how to advertise to AI professionals</td><td>Medium</td><td>Problem-aware, early evaluation. Land on the audience data page.</td></tr>
+        <tr><td>newsletter advertising case studies</td><td>Medium</td><td>Proof-seeking; land on the case study index.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="body">Negative keywords are mandatory, or the budget bleeds into subscriber and creator intent: free newsletter, subscribe, unsubscribe, how to start a newsletter, newsletter template, consumer newsletter, cheap, affordable, email marketing software, monetize newsletter, best newsletters.</p>
+
+  <h3 class="sub">Third-party signals to build <em>clever segments</em></h3>
+  <p class="body">Enrichment signals turn a flat cold list into scored, timed segments. Combine the top three signals in Clay to build a scored account list (3 signals = Priority A), upload to LinkedIn as a Matched Audience company list, and route Priority A contacts to HeyReach outbound in parallel for multi-touch coverage. Multi-touch accounts convert to pipeline at three times or more the single-touch rate.</p>
+  <div class="tbl-wrap">
+    <table class="data">
+      <thead><tr><th>Signal</th><th>What it indicates</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td>Active LinkedIn Ads running</td><td>Company already invests in LinkedIn; the newsletter complements, not replaces</td><td>Ad Library scrape via Clay / Trigify</td></tr>
+        <tr><td>Uses beehiiv or HubSpot email</td><td>In the newsletter ecosystem; understands newsletter economics</td><td>BuiltWith / Clearbit / Clay</td></tr>
+        <tr><td>Hiring demand gen / growth marketer</td><td>60-90 days from a new channel evaluation cycle</td><td>LinkedIn Jobs / Clay</td></tr>
+        <tr><td>Series A-C funding in last 6 months</td><td>Capital to deploy; pressure to show pipeline</td><td>Crunchbase / Clay</td></tr>
+        <tr><td>Bombora / 6sense intent surge</td><td>Actively researching newsletter advertising; buying window open</td><td>Bombora / 6sense (subscription)</td></tr>
+        <tr><td>Multiple employees subscribe</td><td>Organizational awareness already exists</td><td>Subscriber domain enrichment (Khizer to enable)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 class="sub">Your HubSpot is the <em>unfair advantage</em></h3>
+  <p class="body">Because Superhuman AI runs HubSpot, the targeting does not stop at who we reach. DemandSense connects the LinkedIn ads directly to the HubSpot CRM, so the accounts served impressions and engagements match back to real deal records, and Web ID de-anonymizes the companies and people on the advertise site even without a form fill. Three segments no cold list can produce on its own:</p>
+  <div class="grid3">
+    <div class="card"><span class="tag t-pink">Web ID</span><h4>Named site visitors</h4><p>Companies and people who read the sponsorship, audience, and case study pages, surfaced by name and pushed straight into a warm retargeting segment and into HubSpot for outreach.</p></div>
+    <div class="card"><span class="tag t-blue">HubSpot match</span><h4>Open deals that are engaging</h4><p>Accounts already in the HubSpot pipeline that are also engaging with the ads. The highest-priority segment in the build, and one only a CRM connection can produce.</p></div>
+    <div class="card"><span class="tag t-clay">Hidden pipeline</span><h4>Engaged, not yet in CRM</h4><p>Accounts engaging hard with the ads but absent from HubSpot, surfaced automatically and exported to sales, nurture, or outbound. For a lean advertiser sales motion, the most useful list in the system.</p></div>
+  </div>
+  <p class="body">This is also the measurement spine. Because the HubSpot connection is live, every audience above can be judged on influenced pipeline, not just clicks, which is the exact discipline covered in How It Works.</p>
+
+  <div class="cta-row">
+    <button class="btn primary" data-goto="ecosystem">Where the gaps are &rarr;</button>
+    <a class="btn" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book a call</a>
+  </div>
+</section>
+
+<!-- ══════════════════════════ ECOSYSTEM ══════════════════════════ -->
+<section class="view" id="ecosystem">
+  <div class="secnum">03 // CHANNEL ECOSYSTEM</div>
+  <h2 class="sec">Strong top. <span class="bl">Open</span> middle.</h2>
+  <p class="lede">Here is Superhuman AI's advertiser-acquisition motion mapped against the 22 growth motions we grade every program on, stacked as floors. Each floor unlocks the one above it. The Foundation floor is largely running today. The work is the gate into Floor 2: the qualification and capture layer that turns editorial attention into booked advertiser conversations.</p>
+
+  <div class="fig">
+    <div class="tower">
+
+      <div class="floor f-next">
+        <div class="floor-head">
+          <div class="fnum">Floor 05</div>
+          <div class="fname">Compound</div>
+          <span class="fbadge">Where it compounds</span>
+        </div>
+        <div class="chips">
+          <span class="chip gated"><span class="cid">C21</span> Diagnostics and EBR</span>
+          <span class="chip gated"><span class="cid">C22</span> Experimentation</span>
+        </div>
+      </div>
+
+      <div class="gate"><span class="gline"></span>Gate to Floor 5: enough motions running to have something worth comparing</div>
+
+      <div class="floor">
+        <div class="floor-head">
+          <div class="fnum">Floor 04</div>
+          <div class="fname">Scale and cover</div>
+          <span class="fbadge">Opens after Floor 3</span>
+        </div>
+        <div class="chips">
+          <span class="chip gated"><span class="cid">C9</span> Cold and ABM</span>
+          <span class="chip gated"><span class="cid">C17</span> Outreach activation</span>
+          <span class="chip gated"><span class="cid">C15</span> Meta B2B</span>
+          <span class="chip gated"><span class="cid">C16</span> Programmatic</span>
+        </div>
+      </div>
+
+      <div class="gate"><span class="gline"></span>Gate to Floor 4: enrichment in place and enough named accounts to be worth covering</div>
+
+      <div class="floor">
+        <div class="floor-head">
+          <div class="fnum">Floor 03</div>
+          <div class="fname">Signals and intelligence</div>
+          <span class="fbadge">Opens after Floor 2</span>
+        </div>
+        <div class="chips">
+          <span class="chip gated"><span class="cid">C13</span> Account intel</span>
+          <span class="chip gated"><span class="cid">C14</span> Enrichment</span>
+          <span class="chip gated"><span class="cid">C10</span> BOF conversion</span>
+          <span class="chip gated"><span class="cid">C7</span> Conquest search</span>
+          <span class="chip gated"><span class="cid">C20</span> Sales activation</span>
+        </div>
+      </div>
+
+      <div class="gate"><span class="gline"></span>Gate to Floor 3: a warm pool with delivery data to read</div>
+
+      <div class="floor f-next">
+        <div class="floor-head">
+          <div class="fnum">Floor 02</div>
+          <div class="fname">Qualify and capture</div>
+          <span class="fbadge b-next">The next layer</span>
+        </div>
+        <div class="chips">
+          <span class="chip next"><span class="cid">C8</span> LinkedIn retargeting <span class="cnext">Next 2</span></span>
+          <span class="chip next"><span class="cid">C4</span> TL amplification <span class="cnext">Next 3</span></span>
+          <span class="chip"><span class="cid">C12</span> Visitor ID</span>
+          <span class="chip"><span class="cid">C5</span> Brand defense</span>
+          <span class="chip"><span class="cid">C6</span> Solution search</span>
+          <span class="chip"><span class="cid">C3</span> Distribution depth</span>
+        </div>
+      </div>
+
+      <div class="gate"><span class="gline"></span>Gate to Floor 2: C11 conversion tracking, the piece to build first</div>
+
+      <div class="floor f-found">
+        <div class="floor-head">
+          <div class="fnum">Floor 01</div>
+          <div class="fname">Foundation</div>
+          <span class="fbadge b-run">4 of 5 running</span>
+        </div>
+        <div class="chips">
+          <span class="chip run"><span class="cid">C1</span> SEO and content</span>
+          <span class="chip run"><span class="cid">C2</span> Founder thought leadership</span>
+          <span class="chip run"><span class="cid">C18</span> Pages and CRO</span>
+          <span class="chip run"><span class="cid">C19</span> Offer architecture</span>
+          <span class="chip build"><span class="cid">C11</span> Conversion tracking <span class="cnext">Next 1</span></span>
+        </div>
+      </div>
+
+    </div>
+    <div class="tower-legend">
+      <span class="lg"><span class="sw run"></span>Running today</span>
+      <span class="lg"><span class="sw next"></span>Next move</span>
+      <span class="lg"><span class="sw build"></span>Build first</span>
+      <span class="lg"><span class="sw gated"></span>Opens with the floor below</span>
+      <span class="ems">Ecosystem maturity <b>15 / 100</b> &nbsp;·&nbsp; Stage Validate</span>
+    </div>
+    <figcaption>Superhuman AI's advertiser-acquisition motion graded against Impactable's 22-motion growth model. Read from public sources: strong Foundation floor (organic, editorial, sponsorship pages, media-kit offer tiers), with conversion tracking as the one foundation piece to add before paid scales. Floors above unlock in sequence. Maturity score reflects the advertiser-acquisition motion only, not Superhuman AI's subscriber-growth engine, which runs on a separate stack.</figcaption>
+  </div>
+
+
+  <h3 class="sub">What each layer is <em>for</em>, and what we would run</h3>
+  <div class="grid2">
+    <div class="card">
+      <span class="tag t-canopy">Create · Running well</span>
+      <h4>Make demand exist</h4>
+      <p>Zain's 1M+ following and the daily newsletter already generate awareness and editorial authority at the cheapest reach in the system. What we would add: Thought Leader Ads that put paid fuel behind the best existing posts about advertiser value, so no creative discovery phase is needed.</p>
+    </div>
+    <div class="card">
+      <span class="tag t-blue">Connect · To build</span>
+      <h4>Qualify and convert</h4>
+      <p>The hub, and the largest gap. LinkedIn is the only platform that filters the advertiser audience firmographically before spend, and retargets site traffic by company size, industry, and role. This is where the demand-gen buyer gets qualified. It reads signal off every other channel.</p>
+    </div>
+    <div class="card">
+      <span class="tag t-terra">Capture · Running thin</span>
+      <h4>Harvest active demand</h4>
+      <p>The existing comparison pages and ROI calculator already capture some search intent. What we would run: Google Search on high-intent advertiser queries, competitor conquest against TLDR, and brand defense, all feeding the same retargeting pools rather than converting in isolation.</p>
+    </div>
+    <div class="card">
+      <span class="tag t-pink">Intelligence · To build</span>
+      <h4>See what others miss</h4>
+      <p>Web ID de-anonymizes the named companies and people on the advertise site. DemandSense composes five signal sources into one account view. HubSpot sync attaches deal data so influenced pipeline becomes measurable, the exact capability the white space says is unclaimed.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:6px">
+    <span class="tag t-clay">Extend · Not yet needed &nbsp;·&nbsp;</span>
+    <span class="tag t-moss">Activate · Opportunity</span>
+    <h4>Sequenced later, on purpose</h4>
+    <p>Meta and programmatic inherit a qualified pool; they cannot create one, so they are held until LinkedIn has built a pool worth extending against, typically Month 4+. Activation through signal-triggered LinkedIn outreach comes online in Month 3 once the signal layer is surfacing hot accounts. Naming these here rather than quietly omitting them: they are real parts of the system, just not the first parts.</p>
+  </div>
+
+  <div class="callout">
+    <p class="editorial">The single largest coverage gap is the Connect layer. It is also the thesis: <span class="em">build the qualification layer first, and every other channel gets cheaper and more measurable downstream.</span></p>
+  </div>
+
+  <div class="cta-row">
+    <button class="btn primary" data-goto="howitworks">How the motion runs &rarr;</button>
+    <a class="btn" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book a call</a>
+  </div>
+</section>
+
+<!-- ══════════════════════════ HOW IT WORKS ══════════════════════════ -->
+<section class="view" id="howitworks">
+  <div class="secnum">04 // HOW IT WORKS</div>
+  <h2 class="sec">One motion, <em>not</em> a menu</h2>
+  <p class="lede">Every channel runs as one system with LinkedIn as the signals hub. The order is deliberate, and each layer makes the next one cheaper. Here is how the pieces connect, and how the measurement finally answers the question your own advertisers ask you.</p>
+
+  <div class="fig fig-scroll">
+    <svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Create, Connect, Capture flow with LinkedIn as hub">
+      <!-- CREATE -->
+      <rect x="14" y="90" width="150" height="70" rx="10" fill="none" stroke="var(--canopy)"/>
+      <text class="svg-canopy" x="89" y="118" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="13" fill="var(--accent-text)">CREATE</text>
+      <text x="89" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="var(--muted)">Organic + TL Ads</text>
+      <!-- CAPTURE -->
+      <rect x="14" y="10" width="150" height="60" rx="10" fill="none" stroke="var(--terracotta)"/>
+      <text class="svg-terra" x="89" y="35" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="13" fill="var(--terracotta)">CAPTURE</text>
+      <text x="89" y="53" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="var(--muted)">Google + SEO</text>
+      <!-- CONNECT hub -->
+      <rect x="270" y="60" width="180" height="130" rx="14" fill="var(--navy)" stroke="var(--blue)" stroke-width="2"/>
+      <text class="svg-onnavy" x="360" y="105" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="15" fill="#7FC9EC">CONNECT</text>
+      <text x="360" y="126" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="var(--bone)">LinkedIn = signals hub</text>
+      <text x="360" y="146" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="var(--bone)">Qualify · Retarget · ABM</text>
+      <!-- INTEL -->
+      <rect x="556" y="60" width="150" height="130" rx="12" fill="none" stroke="var(--jet-pink)"/>
+      <text class="svg-pink" x="631" y="100" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="12" fill="var(--jet-pink)">INTEL</text>
+      <text x="631" y="120" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" fill="var(--muted)">Web ID</text>
+      <text x="631" y="136" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" fill="var(--muted)">DemandSense</text>
+      <text x="631" y="152" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" fill="var(--muted)">CRM sync</text>
+      <!-- arrows -->
+      <g stroke="var(--blue)" stroke-width="1.5" fill="none" marker-end="url(#ah)">
+        <path d="M164 40 C 220 40, 240 90, 268 100"/>
+        <path d="M164 125 L 268 125"/>
+        <path d="M450 125 L 554 125"/>
+      </g>
+      <path d="M556 160 C 460 210, 200 210, 89 162" stroke="var(--jet-pink)" stroke-width="1.2" fill="none" stroke-dasharray="4 3" marker-end="url(#ap)"/>
+      <text class="svg-pink" x="330" y="205" font-family="JetBrains Mono, monospace" font-size="9" fill="var(--jet-pink)">signal feeds back &rarr; sharpens targeting each cycle</text>
+      <defs>
+        <marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="var(--blue)"/></marker>
+        <marker id="ap" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="var(--jet-pink)"/></marker>
+      </defs>
+    </svg>
+    <figcaption>Create and Capture feed the Connect hub, which qualifies and retargets. The Intelligence layer reads every channel and feeds signal back so targeting, messaging, and budget sharpen each quarter rather than resetting.</figcaption>
+  </div>
+
+  <h3 class="sub">The compounding <em>argument</em></h3>
+  <p class="body">Judged alone, LinkedIn looks expensive at $70 to $120 CPM next to Google's $1 to $5 CPC. Judged as a system, each layer lowers the cost of the next. Google gets cheaper because LinkedIn and organic create the brand searches that convert. LinkedIn gets cheaper because it retargets the traffic that search and SEO paid for, and warm audiences run roughly 40% higher CTR than cold. When Meta and programmatic come online later, they finally have a qualified pool to work against, which is where the roughly 28% blended CAC reduction from layering Meta correctly onto LinkedIn comes from.</p>
+
+  <h3 class="sub">The signal layer, <em>plainly</em></h3>
+  <p class="body">Most agencies rent a dashboard and report clicks. Impactable runs on DemandSense, composing five signal sources into one account-level view: HubSpot, LinkedIn paid, LinkedIn organic, companies on the site, and people on the site. What that produces for Superhuman AI:</p>
+  <div class="grid2">
+    <div class="card"><span class="tag t-pink">Web ID</span><h4>Named companies and people on the site</h4><p>De-anonymizes who visited the sponsorship, audience, and case study pages, even without a form fill. For a lean GTM team, that is warm advertiser intent you would otherwise never see.</p></div>
+    <div class="card"><span class="tag t-blue">Account exposure map</span><h4>Who is served, who is underserved</h4><p>Which target accounts are getting impressions and engaging, versus which are getting little delivery. Underserved accounts move to outreach or, later, Meta and programmatic to close the coverage gap.</p></div>
+    <div class="card"><span class="tag t-canopy">Accounts in motion</span><h4>Signal surges with a next action</h4><p>Signal pools stacked per account, with an engagement surge score and a recommended next move. Multi-touch accounts convert to pipeline at three times or more the single-touch rate.</p></div>
+    <div class="card"><span class="tag t-clay">Hidden pipeline</span><h4>Heavy engagement, no deal record</h4><p>Accounts engaging hard with the ads but absent from HubSpot, surfaced automatically and exportable to sales, nurture, or outbound. For a lean advertiser sales motion, the most useful list in the system.</p></div>
+  </div>
+
+  <h3 class="sub">HubSpot sync and <em>influenced revenue</em></h3>
+  <p class="body">This is the closing argument, and it is the white space made real. Campaign Manager reports impressions and clicks and has no visibility into HubSpot, so it structurally cannot answer whether LinkedIn brought any advertiser deals. Because Superhuman AI already runs HubSpot, DemandSense authorizes the connection once and deal data flows in, matching to the accounts that saw or engaged with the ads. You choose what counts as influence (impressions, clicks, engagements, or site visits) and set the window to your real advertiser sales cycle. The outputs: influenced pipeline, closed-won and closed-lost in one view, a campaign influence score for scale-or-cut decisions, and account journeys tying anonymous site visits, through Web ID, back to named companies and then to the HubSpot deal record.</p>
+
+  <div class="video-wrap">
+    <iframe src="https://www.youtube-nocookie.com/embed/7Pqs4jgyZA4" title="DemandSense influenced revenue walkthrough" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+
+  <div class="callout">
+    <p class="editorial">You sell attribution to your advertisers. <span class="em">This is you running the exact discipline you ask them to adopt,</span> on your own advertiser acquisition. No competitor in the category can currently show that.</p>
+  </div>
+
+  <h3 class="sub">What we report, and what we <em>do not promise</em></h3>
+  <div class="tbl-wrap">
+    <table class="data">
+      <thead><tr><th>Layer</th><th>Primary metric</th><th>Secondary read</th></tr></thead>
+      <tbody>
+        <tr><td>Create (TL Ads)</td><td>Cost per engagement</td><td>Retargeting pool growth rate</td></tr>
+        <tr><td>Connect (LinkedIn)</td><td>Cost per qualified lead, CTR by tier</td><td>Account exposure coverage, engagement by seniority</td></tr>
+        <tr><td>Capture (Google)</td><td>Cost per media kit request, brand vs non-brand</td><td>Assisted conversions into retargeting</td></tr>
+        <tr><td>Activate (outreach)</td><td>Reply rate, meetings booked</td><td>Multi-signal account conversion rate</td></tr>
+        <tr><td>Intelligence (HubSpot)</td><td>Influenced pipeline, influenced closed-won</td><td>Campaign influence score, hidden pipeline count</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="body"><strong>What we do not promise.</strong> Full econometric media mix modeling is a specialist discipline, usually in-house or with a dedicated analytics partner, and we do not claim it. Our attribution is influenced-pipeline measurement anchored in HubSpot deal data, which is honest and defensible, not a modeled forecast. And reporting is only as good as the conversion capture underneath it, so events get defined and verified in Week 1. This motion is scoped to advertiser acquisition; it is not measured on cost per subscriber, and we say so plainly so it is never judged against a metric it was not built to move.</p>
+
+  <div class="cta-row">
+    <button class="btn primary" data-goto="paths">See the paths forward &rarr;</button>
+    <a class="btn" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book a call</a>
+  </div>
+</section>
+
+<!-- ══════════════════════════ PATHS FORWARD ══════════════════════════ -->
+<section class="view" id="paths">
+  <div class="secnum">05 // PATHS FORWARD</div>
+  <h2 class="sec">Where we <em>fit</em>, and where we don't</h2>
+  <p class="lede">Before any pricing, the honest part. Conceding what we are not the answer for is a stronger position than a clean pitch, and it keeps the rest of this straight.</p>
+
+  <div class="fit-card fit-yes">
+    <h4>Where we fit</h4>
+    <p>Building the Connect layer you do not have yet: qualifying the advertiser buyer on LinkedIn, capturing in-market demand on Google, and attaching CRM attribution so your advertiser acquisition is measured the way you ask your advertisers to measure. This is a cold-start LinkedIn-first motion with a signal layer underneath. It is the exact shape of work we run.</p>
+  </div>
+  <div class="fit-card fit-no">
+    <h4>Where we are not the first answer</h4>
+    <p>Your subscriber-growth engine (Meta, beehiiv Ad Network, organic) is already working and is a different motion with a different metric. We would not touch it first, and we would not measure this program against cost per subscriber. If the goal were subscriber volume rather than advertiser pipeline, LinkedIn would not be the place to start, and we would say so.</p>
+  </div>
+  <div class="fit-card fit-no">
+    <h4>On the $499 Channel Check</h4>
+    <p>Our express diagnostic inspects a live ad account for waste. You do not have a running advertiser-acquisition ad account to inspect yet, so it is not the right first step here. We are flagging it as not-yet-relevant rather than selling it. The free Demand Plan, which produced this room, stays free.</p>
+  </div>
+
+  <h3 class="sub">The <em>ladder</em></h3>
+  <p class="body">Priced to the operation, not the ad budget. Start on one channel, climb as results earn it. Pricing pulled live from impactable.marketing.</p>
+
+  <div class="ladder">
+    <div class="rung feature">
+      <div class="rung-name">Core</div>
+      <div class="rung-price">from $3,000/mo</div>
+      <div class="rung-scope">One channel · up to $15k/mo ad spend</div>
+      <ul>
+        <li>Full-funnel strategist plus execution pod on one channel</li>
+        <li>Signal composition and ABM audience build</li>
+        <li>DemandSense five-source signals included</li>
+        <li>Quarterly diagnostic Impact Report</li>
+      </ul>
+      <a class="btn primary" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Start here</a>
+    </div>
+    <div class="rung">
+      <div class="rung-name">Growth</div>
+      <div class="rung-price">from $4,500/mo</div>
+      <div class="rung-scope">Two channels · up to $25k/mo combined</div>
+      <ul>
+        <li>Everything in Core, across two channels as one motion</li>
+        <li>Web ID de-anonymizes companies and people on your site</li>
+        <li>Shared signals and cross-channel retargeting</li>
+        <li>Search captures demand, LinkedIn creates it</li>
+      </ul>
+      <a class="btn" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Talk to sales</a>
+    </div>
+    <div class="rung">
+      <div class="rung-name">Scale</div>
+      <div class="rung-price">$6k - $12k/mo</div>
+      <div class="rung-scope">Multi-channel · multi-account · multi-geo</div>
+      <ul>
+        <li>Dedicated senior strategist and full pod</li>
+        <li>CRM synced with DemandSense, board-ready reporting</li>
+        <li>Full stack plus Web ID and CAPI to LinkedIn</li>
+        <li>Quarterly EBR with board-grade Impact Report</li>
+      </ul>
+      <a class="btn" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book a call</a>
+    </div>
+    <div class="rung">
+      <div class="rung-name">Custom</div>
+      <div class="rung-price">$25k - $500k+/mo</div>
+      <div class="rung-scope">Multi-brand, global, full-ecosystem</div>
+      <ul>
+        <li>Scoped to the operation, not a package</li>
+        <li>Pod, attribution, and reporting built around your business</li>
+        <li>Same senior team, no ceiling</li>
+      </ul>
+      <a class="btn" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book a call</a>
+    </div>
+  </div>
+  <p class="body" style="font-size:13px;color:var(--muted)">The free Demand Plan was our own analysis, and it produced this room. It stays free. The full strategy is scoped on the call, so there is no strike-through here and no sunk-value trick. Impactable runs $5k to $500k per month in ad spend, so the ladder holds whether this starts small or starts serious.</p>
+
+  <h3 class="sub">Proof that <em>matches</em> your situation</h3>
+
+  <div class="proof">
+    <div class="proof-head"><span class="proof-name">HeyReach</span><span class="proof-stat">13x ROAS · 158 customers · under 6 months</span></div>
+    <p class="proof-why"><b>Why this one for you:</b> A product-led SaaS with strong organic traction and no paid playbook, whose earlier paid attempts brought cheap sign-ups that churned. Impactable put paid fuel behind the warm audience already built from creator content and site traffic, exactly the shape of Superhuman AI's situation: a strong organic engine with no qualification layer beneath it. The single best ad was a real practitioner post, boosted, which is the Thought Leader Ads play proposed here.</p>
+  </div>
+
+  <div class="proof">
+    <div class="proof-head"><span class="proof-name">Vertical-AI SaaS</span><span class="proof-stat">21x ROAS · $389K closed-won · $805K pipeline / 90 days</span></div>
+    <p class="proof-why"><b>Why this one for you:</b> An ad account producing almost nothing, rebuilt into an attribution engine where every dollar of spend was tied to closed revenue through the client's connected CRM. This is the attribution white space made real: the influenced-pipeline reporting that answers the CFO question, run on a company starting close to zero on paid, exactly the cold-start position Superhuman AI's advertiser acquisition is in today.</p>
+  </div>
+
+  <div class="proof">
+    <div class="proof-head"><span class="proof-name">Early-Stage Life Sciences</span><span class="proof-stat">Zero paid history to 32 conversions / 90 days</span></div>
+    <p class="proof-why"><b>Why this one for you:</b> A referral-only firm with no paid history at all, turned into a full-funnel LinkedIn and Google engine from a standing start in 90 days, now renewing and expanding. The clearest evidence that a cold start with no warm pool, which is precisely where this motion begins, becomes a working engine on the same sequence proposed in this room.</p>
+  </div>
+
+  <h3 class="sub">The one <em>recommendation</em></h3>
+  <div class="callout">
+    <p class="editorial">Start on <span class="em">Core, one channel, LinkedIn as the hub.</span> Build the Connect layer against the ABM lists and the performance-marketer persona, install the Insight Tag so the warm pool starts compounding, and get the HubSpot sync configured so the influenced-pipeline story is ready when the first advertiser deals land. Prove it on one buying motion, then add Google and climb to Growth when the numbers earn it.</p>
+  </div>
+
+  <div class="cta-row">
+    <a class="btn primary" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book a strategy call</a>
+    <a class="btn blue" href="https://impactable.marketing/competitor-intel-report" target="_blank" rel="noopener">About the free Demand Plan</a>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="foot">
+    <p class="foot-line">Built from public sources with no account access. Estimates are indicative, not forecasts. Unknowns are flagged rather than filled in. DemandSense and Web ID are Impactable's own software.</p>
+    <div class="foot-toggle">
+      <button class="toggle-btn" aria-expanded="false" aria-controls="foot-notes">
+        <span class="toggle-chip">+</span><span><span class="vshow">Show </span>full notes and limitations</span>
+      </button>
+      <div class="toggle-body" id="foot-notes">
+        <p class="foot-line" style="margin-top:12px">Sources: advertise.superhuman.ai, advertise.tldr.tech, therundown.ai/advertise, morningbrewinc.com, beehiiv.com, BuySellAds, Readless 2026 reviews, Dupple CPM benchmarks, beehiiv case study (June 2025), and impactable.marketing (pricing pulled live August 4, 2026). All subscriber, open-rate, and revenue figures are self-reported by the respective publishers. Pricing for competitors is inferred from independent third-party benchmarks and may differ from actual rates. Audience size estimates are ranges based on LinkedIn Campaign Manager approximations and should be validated at build. Warm pool sizes and the CRM advertiser-contact list are flagged as unknown and require confirmation from Khizer. The observation that no LinkedIn Insight Tag is present on the advertise subdomain is from a public HTML read and should be confirmed in Campaign Manager. Signal sources such as Bombora and 6sense require third-party subscriptions. Case study figures are as delivered by Impactable, named with permission or anonymized where required. This room is a strategic read to inform a conversation, not a contract or a guarantee of results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+<script>
+(function(){
+  function show(v){
+    var el=document.getElementById(v);
+    if(!el||!el.classList.contains('view'))return;
+    document.querySelectorAll('.view').forEach(function(s){s.classList.toggle('active',s.id===v);});
+    document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('active',t.dataset.v===v);});
+    window.scrollTo({top:0,behavior:'smooth'});
+    try{history.replaceState(null,'', '#'+v);}catch(e){}
+  }
+  document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){show(t.dataset.v);});});
+  document.querySelectorAll('[data-goto]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();show(a.dataset.goto);});});
+  window.addEventListener('hashchange',function(){
+    var h=location.hash.replace('#','');
+    if(h)show(h);
+  });
+  // toggles
+  document.querySelectorAll('.toggle-btn').forEach(function(b){
+    b.addEventListener('click',function(){
+      var exp=b.getAttribute('aria-expanded')==='true';
+      b.setAttribute('aria-expanded',String(!exp));
+      var body=document.getElementById(b.getAttribute('aria-controls'));
+      if(body)body.classList.toggle('open',!exp);
+    });
+  });
+  // theme
+  var root=document.documentElement, tbtn=document.getElementById('themeBtn');
+  var saved=null; try{saved=localStorage.getItem('imp_theme');}catch(e){}
+  if(saved){root.setAttribute('data-theme',saved);}
+  function icon(){tbtn.textContent = root.getAttribute('data-theme')==='light' ? '☀' : '☾';}
+  icon();
+  tbtn.addEventListener('click',function(){
+    var t=root.getAttribute('data-theme')==='light'?'dark':'light';
+    root.setAttribute('data-theme',t);
+    try{localStorage.setItem('imp_theme',t);}catch(e){}
+    icon();
+  });
+  // deep link on load
+  var h=location.hash.replace('#','');
+  if(h){var el=document.getElementById(h); if(el&&el.classList.contains('view'))show(h);}
+})();
+</script>
+</body>
+</html>
